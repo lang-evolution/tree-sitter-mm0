@@ -11,6 +11,7 @@
         "mm1"
       ],
       "injection-regex": "^mm0$",
+      "highlights": "queries/highlights.scm",
       "class-name": "TreeSitterMm0"
     }
   ],
