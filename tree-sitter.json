@@ -1,0 +1,42 @@
+{
+  "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
+  "grammars": [
+    {
+      "name": "mm0",
+      "camelcase": "MM0",
+      "title": "Metamath Zero",
+      "scope": "source.mm0",
+      "file-types": [
+        "mm0",
+        "mm1"
+      ],
+      "injection-regex": "^mm0$",
+      "class-name": "TreeSitterMm0"
+    }
+  ],
+  "metadata": {
+    "version": "1.0.0",
+    "license": "MIT",
+    "description": "Mm0 grammar for tree-sitter",
+    "authors": [
+      {
+        "name": "Andreas",
+        "url": ""
+      }
+    ],
+    "links": {
+      "repository": "git@github.com:lang-evolution/tree-sitter-mm0",
+      "funding": ""
+    }
+  },
+  "bindings": {
+    "c": true,
+    "go": true,
+    "java": true,
+    "node": true,
+    "python": true,
+    "rust": true,
+    "swift": true,
+    "zig": true
+  }
+}
