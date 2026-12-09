@@ -1,7 +1,7 @@
 [package]
 name = "tree-sitter-mm0"
 description = "Mm0 grammar for tree-sitter"
-version = "1.0.0"
+version = "1.0.1"
 authors = ["Andreas"]
 license = "MIT"
 readme = "README.md"

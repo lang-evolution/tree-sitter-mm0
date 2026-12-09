@@ -1,6 +1,6 @@
 LANGUAGE_NAME := tree-sitter-mm0
 HOMEPAGE_URL := git@github.com:lang-evolution/tree-sitter-mm0
-VERSION := 1.0.0
+VERSION := 1.0.1
 
 # repository
 SRC_DIR := src

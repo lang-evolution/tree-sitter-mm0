@@ -16,7 +16,7 @@
     }
   ],
   "metadata": {
-    "version": "1.0.0",
+    "version": "1.0.1",
     "license": "MIT",
     "description": "Mm0 grammar for tree-sitter",
     "authors": [

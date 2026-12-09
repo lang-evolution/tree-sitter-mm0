@@ -1,6 +1,6 @@
 {
   "name": "tree-sitter-mm0",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Mm0 grammar for tree-sitter",
   "type": "module",
   "repository": {

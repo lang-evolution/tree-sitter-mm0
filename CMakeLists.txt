@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-mm0
-        VERSION "1.0.0"
+        VERSION "1.0.1"
         DESCRIPTION "Mm0 grammar for tree-sitter"
         HOMEPAGE_URL "git@github.com:lang-evolution/tree-sitter-mm0"
         LANGUAGES C)
